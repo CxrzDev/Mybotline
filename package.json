@@ -1,0 +1,24 @@
+{
+  "name": "line-self-bot",
+  "version": "1.0.0",
+  "description": "LINE self-bot with QR code login and command handling",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [
+    "line",
+    "bot",
+    "self-bot",
+    "qr-code"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@line/bot-sdk": "^8.4.1",
+    "axios": "^1.6.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
